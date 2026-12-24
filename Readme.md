@@ -1,5 +1,7 @@
 # MCP Architecture
 
+MCP : Standard way of Effeciently adding tools , prompts , resources into AI APPs(LLM)
+
 MCP HOST , CLIENT , SERVER
 
 for each SERVER there would be a CLIENT , a HOST can have multiple MCP SERVER therfore a HOST can have multiple clients
