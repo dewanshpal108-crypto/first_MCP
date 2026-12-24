@@ -29,7 +29,7 @@ MCP is stateless protocol
 3. Select to "MCP Servers" section
 4. Under User specific MCP Click on + button
 5. Enter the Command "npx tsx src/index.ts"
-6. Enter the name of the MCP server
+6. Enter the Session_ID of the MCP server
 7. Configuration 
         ```typescript
 
